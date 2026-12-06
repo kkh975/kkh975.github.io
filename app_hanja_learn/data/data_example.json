@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "data": [
     {
   "id": 1,
@@ -5223,7 +5223,7 @@
           },
           {
             "word": "一月目",
-            "kana": "<ruby>一<rt>いち</rt></ruby><ruby>月<rt>がつ</rt></ruby><ruby>目<rt>め</rt></ruby>",
+            "kana": "<ruby>一<rt>ひと</rt></ruby><ruby>月<rt>つき</rt></ruby><ruby>目<rt>め</rt></ruby>",
             "meaning": {
               "ko": "첫째 달",
               "en": "the first month"
@@ -5231,7 +5231,7 @@
             "sentences": [
               {
                 "sentence": "一月目は慣れるのに時間がかかった。",
-                "kana": "<ruby>一<rt>いち</rt></ruby><ruby>月<rt>がつ</rt></ruby><ruby>目<rt>め</rt></ruby>は<ruby>慣<rt>な</rt></ruby>れるのに<ruby>時<rt>じ</rt></ruby><ruby>間<rt>かん</rt></ruby>がかかった。",
+                "kana": "<ruby>一月<rt>ひとつき</rt></ruby><ruby>目<rt>きめ</rt></ruby>は<ruby>慣<rt>な</rt></ruby>れるのに<ruby>時<rt>じ</rt></ruby><ruby>間<rt>かん</rt></ruby>がかかった。",
                 "meaning": {
                   "ko": "첫 달은 익숙해지는 데 시간이 걸렸다.",
                   "en": "It took time to get used to things in the first month."
@@ -8946,7 +8946,7 @@
           },
           {
             "word": "背泳ぎ",
-            "kana": "<ruby>背泳ぎ<rt>せおよぎ</rt></ruby>",
+            "kana": "<ruby>背<rt>せ</rt></ruby><ruby>泳<rt>およ</rt></ruby>ぎ",
             "meaning": {
               "ko": "배영",
               "en": "backstroke"
@@ -10582,7 +10582,7 @@
         "examples": [
           {
             "word": "ご利益",
-            "kana": "ご<ruby>利<rt>り</rt></ruby><ruby>益<rt>えき</rt></ruby>",
+            "kana": "ご<ruby>利<rt>り</rt></ruby><ruby>益<rt>やく</rt></ruby>",
             "meaning": {
               "ko": "신불의 은혜",
               "en": "divine favor"
@@ -10590,7 +10590,7 @@
             "sentences": [
               {
                 "sentence": "神社に参拝してご利益を祈った。",
-                "kana": "<ruby>神<rt>じん</rt></ruby><ruby>社<rt>じゃ</rt></ruby>に<ruby>参<rt>さん</rt></ruby><ruby>拝<rt>ぱい</rt></ruby>してご<ruby>利<rt>り</rt></ruby><ruby>益<rt>えき</rt></ruby>を<ruby>祈<rt>いの</rt></ruby>った。",
+                "kana": "<ruby>神<rt>じん</rt></ruby><ruby>社<rt>じゃ</rt></ruby>に<ruby>参<rt>さん</rt></ruby><ruby>拝<rt>ぱい</rt></ruby>してご<ruby>利<rt>り</rt></ruby><ruby>益<rt>やく</rt></ruby>を<ruby>祈<rt>いの</rt></ruby>った。",
                 "meaning": {
                   "ko": "신사에 참배하여 복을 빌었다.",
                   "en": "I visited the shrine and prayed for divine favor."
@@ -15140,7 +15140,7 @@
           },
           {
             "word": "福岡県",
-            "kana": "<ruby>福<rt>ふく</rt></ruby><ruby>岡<rt>をか</rt></ruby><ruby>県<rt>けん</rt></ruby>",
+            "kana": "<ruby>福<rt>ふく</rt></ruby><ruby>岡<rt>おか</rt></ruby><ruby>県<rt>けん</rt></ruby>",
             "meaning": {
               "ko": "후쿠오카 현",
               "en": "Fukuoka Prefecture"
@@ -17002,7 +17002,7 @@
         "examples": [
           {
             "word": "白日の下にさらされる",
-            "kana": "<ruby>白<rt>はく</rt></ruby><ruby>日<rt>じつ</rt></ruby>の<ruby>下<rt>した</rt></ruby>にさらされる",
+            "kana": "<ruby>白<rt>はく</rt></ruby><ruby>日<rt>じつ</rt></ruby>の<ruby>下<rt>もと</rt></ruby>にさらされる",
             "meaning": {
               "ko": "백일하에 드러나다",
               "en": "exposed to broad daylight"
@@ -25311,7 +25311,7 @@
         "examples": [
           {
             "word": "開ける",
-            "kana": "<ruby>開<rt>あ</rt></ruby>ける",
+            "kana": "<ruby>開<rt>ひら</rt></ruby>ける",
             "meaning": {
               "ko": "열리다",
               "en": "to become open / to open (intransitive)"
@@ -25421,7 +25421,7 @@
         "examples": [
           {
             "word": "開ける",
-            "kana": "<ruby>開<rt>あ</rt></ruby>ける",
+            "kana": "<ruby>開<rt>ひら</rt></ruby>ける",
             "meaning": {
               "ko": "열리다",
               "en": "to become open / to open (intransitive)"
@@ -25475,7 +25475,7 @@
             "sentences": [
               {
                 "sentence": "箱を開けると中に手紙が入っていた。",
-                "kana": "<ruby>箱<rt>はこ</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けると<ruby>中<rt>なか</rt></ruby>に<ruby>手<rt>て</rt></ruby><ruby>紙<rt>がみ</rt></ruby>が<ruby>入<rt>はい</rt></ruby>っていた。",
+                "kana": "<ruby>箱<rt>はこ</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>けると<ruby>中<rt>なか</rt></ruby>に<ruby>手<rt>て</rt></ruby><ruby>紙<rt>がみ</rt></ruby>が<ruby>入<rt>はい</rt></ruby>っていた。",
                 "meaning": {
                   "ko": "상자를 열어 보니 안에 편지가 들어 있었다.",
                   "en": "When I opened the box, there was a letter inside."
@@ -28556,7 +28556,7 @@
           },
           {
             "word": "角",
-            "kana": "<ruby>角<rt>かど</rt></ruby>",
+            "kana": "<ruby>角<rt>つの</rt></ruby>",
             "meaning": {
               "ko": "뿔",
               "en": "horn"
@@ -44209,7 +44209,7 @@
           },
           {
             "word": "この期に及んで",
-            "kana": "この<ruby>期<rt>き</rt></ruby>に<ruby>及<rt>およ</rt></ruby>んで",
+            "kana": "この<ruby>期<rt>ご</rt></ruby>に<ruby>及<rt>およ</rt></ruby>んで",
             "meaning": {
               "ko": "이제 와서",
               "en": "at this late hour"
@@ -44217,7 +44217,7 @@
             "sentences": [
               {
                 "sentence": "この期に及んで諦めるわけにはいかない。",
-                "kana": "この<ruby>期<rt>き</rt></ruby>に<ruby>及<rt>およ</rt></ruby>んで<ruby>諦<rt>あきら</rt></ruby>めるわけにはいかない。",
+                "kana": "この<ruby>期<rt>ご</rt></ruby>に<ruby>及<rt>およ</rt></ruby>んで<ruby>諦<rt>あきら</rt></ruby>めるわけにはいかない。",
                 "meaning": {
                   "ko": "이제 와서 포기할 수는 없다.",
                   "en": "At this late stage, we cannot give up."
@@ -45379,7 +45379,7 @@
         "examples": [
           {
             "word": "機",
-            "kana": "<ruby>機<rt>き</rt></ruby>",
+            "kana": "<ruby>機<rt>はた</rt></ruby>",
             "meaning": {
               "ko": "베틀",
               "en": "loom"
@@ -48088,7 +48088,7 @@
           },
           {
             "word": "九重",
-            "kana": "<ruby>九<rt>く</rt></ruby><ruby>重<rt>じゅう</rt></ruby>",
+            "kana": "<ruby>九<rt>ここの</rt></ruby><ruby>重<rt>え</rt></ruby>",
             "meaning": {
               "ko": "아홉 겹; 지명(ここのえ)",
               "en": "ninefold; (place name) Kokonoe"
@@ -48096,7 +48096,7 @@
             "sentences": [
               {
                 "sentence": "大分県には九重という美しい山地がある。",
-                "kana": "<ruby>大<rt>おお</rt></ruby><ruby>分<rt>いた</rt></ruby><ruby>県<rt>けん</rt></ruby>には<ruby>九<rt>く</rt></ruby><ruby>重<rt>じゅう</rt></ruby>という<ruby>美<rt>うつく</rt></ruby>しい<ruby>山<rt>さん</rt></ruby><ruby>地<rt>ち</rt></ruby>がある。",
+                "kana": "<ruby>大<rt>おお</rt></ruby><ruby>分<rt>いた</rt></ruby><ruby>県<rt>けん</rt></ruby>には<ruby>九重<rt>ここのえ</rt></ruby>という<ruby>美<rt>うつく</rt></ruby>しい<ruby>山<rt>さん</rt></ruby><ruby>地<rt>ち</rt></ruby>がある。",
                 "meaning": {
                   "ko": "오이타현에는 '九重'라는 아름다운 산지가 있다.",
                   "en": "In Oita Prefecture, there is a beautiful mountain area called 'Kokonoe'."
@@ -57103,7 +57103,7 @@
           },
           {
             "word": "業",
-            "kana": "<ruby>業<rt>ごう</rt></ruby>",
+            "kana": "<ruby>業<rt>わざ</rt></ruby>",
             "meaning": {
               "ko": "기술",
               "en": "deed"
@@ -75740,7 +75740,7 @@
         "examples": [
           {
             "word": "故",
-            "kana": "<ruby>故<rt>こ</rt></ruby>",
+            "kana": "<ruby>故<rt>ゆえ</rt></ruby>",
             "meaning": {
               "ko": "까닭",
               "en": "reason / circumstance"
@@ -83657,7 +83657,7 @@
             "sentences": [
               {
                 "sentence": "窓を開けると花の香りがした。",
-                "kana": "<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けると<ruby>花<rt>はな</rt></ruby>の<ruby>香<rt>かお</rt></ruby>りがした。",
+                "kana": "<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>けると<ruby>花<rt>はな</rt></ruby>の<ruby>香<rt>かお</rt></ruby>りがした。",
                 "meaning": {
                   "ko": "창문을 열자 꽃향기가 났다.",
                   "en": "When I opened the window, I smelled the fragrance of flowers."
@@ -102095,7 +102095,7 @@
           },
           {
             "word": "市",
-            "kana": "<ruby>市<rt>し</rt></ruby>",
+            "kana": "<ruby>市<rt>いち</rt></ruby>",
             "meaning": {
               "ko": "시장",
               "en": "market"
@@ -107077,7 +107077,7 @@
         "examples": [
           {
             "word": "字",
-            "kana": "<ruby>字<rt>じ</rt></ruby>",
+            "kana": "<ruby>字<rt>あざ</rt></ruby>",
             "meaning": {
               "ko": "행정 구역 단위",
               "en": "village section"
@@ -111481,7 +111481,7 @@
         "examples": [
           {
             "word": "実",
-            "kana": "<ruby>実<rt>じつ</rt></ruby>",
+            "kana": "<ruby>実<rt>み</rt></ruby>",
             "meaning": {
               "ko": "열매",
               "en": "fruit"
@@ -111898,7 +111898,7 @@
         "examples": [
           {
             "word": "社",
-            "kana": "<ruby>社<rt>しゃ</rt></ruby>",
+            "kana": "<ruby>社<rt>やしろ</rt></ruby>",
             "meaning": {
               "ko": "신사",
               "en": "shrine"
@@ -121469,7 +121469,7 @@
           },
           {
             "word": "十個",
-            "kana": "<ruby>十<rt>じゅう</rt></ruby><ruby>個<rt>こ</rt></ruby>",
+            "kana": "<ruby>十<rt>じゅっ</rt></ruby><ruby>個<rt>こ</rt></ruby>",
             "meaning": {
               "ko": "열 개",
               "en": "ten pieces"
@@ -121477,7 +121477,7 @@
             "sentences": [
               {
                 "sentence": "リンゴを十個買いました。",
-                "kana": "リンゴを<ruby>十<rt>じゅう</rt></ruby><ruby>個<rt>こ</rt></ruby><ruby>買<rt>か</rt></ruby>いました。",
+                "kana": "リンゴを<ruby>十<rt>じゅっ</rt></ruby><ruby>個<rt>こ</rt></ruby><ruby>買<rt>か</rt></ruby>いました。",
                 "meaning": {
                   "ko": "사과를 열 개 샀다.",
                   "en": "I bought ten apples."
@@ -121505,7 +121505,7 @@
           },
           {
             "word": "十回",
-            "kana": "<ruby>十<rt>じゅう</rt></ruby><ruby>回<rt>かい</rt></ruby>",
+            "kana": "<ruby>十<rt>じゅっ</rt></ruby><ruby>回<rt>かい</rt></ruby>",
             "meaning": {
               "ko": "십회",
               "en": "ten times"
@@ -121609,7 +121609,7 @@
           },
           {
             "word": "十重",
-            "kana": "<ruby>十<rt>じゅう</rt></ruby><ruby>重<rt>じゅう</rt></ruby>",
+            "kana": "<ruby>十<rt>と</rt></ruby><ruby>重<rt>え</rt></ruby>",
             "meaning": {
               "ko": "십중/여러 겹",
               "en": "tenfold; layered"
@@ -122531,7 +122531,7 @@
           },
           {
             "word": "十重二十重",
-            "kana": "<ruby>十<rt>じゅう</rt></ruby><ruby>重<rt>じゅう</rt></ruby><ruby>二<rt>に</rt></ruby><ruby>十<rt>じゅう</rt></ruby><ruby>重<rt>じゅう</rt></ruby>",
+            "kana": "<ruby>十<rt>と</rt></ruby><ruby>重<rt>え</rt></ruby><ruby>二十<rt>はた</rt></ruby><ruby>重<rt>え</rt></ruby>",
             "meaning": {
               "ko": "이중삼중/겹겹이",
               "en": "manyfold"
@@ -141160,7 +141160,7 @@
           },
           {
             "word": "神々しい",
-            "kana": "<ruby>神々しい<rt>こうごうしい</rt></ruby>",
+            "kana": "<ruby>神々<rt>こうごう</rt></ruby>しい",
             "meaning": {
               "ko": "성스럽다",
               "en": "divine"
@@ -149788,7 +149788,7 @@
         "examples": [
           {
             "word": "声明",
-            "kana": "<ruby>声<rt>せい</rt></ruby><ruby>明<rt>めい</rt></ruby>",
+            "kana": "<ruby>声<rt>しょう</rt></ruby><ruby>明<rt>みょう</rt></ruby>",
             "meaning": {
               "ko": "성명(불교의 의식 노래)/불교 성가",
               "en": "shōmyō (Buddhist chant); religious chant"
@@ -153902,7 +153902,7 @@
         "examples": [
           {
             "word": "今夕",
-            "kana": "<ruby>今<rt>こん</rt></ruby><ruby>夕<rt>ゆう</rt></ruby>",
+            "kana": "<ruby>今<rt>こん</rt></ruby><ruby>夕<rt>せき</rt></ruby>",
             "meaning": {
               "ko": "오늘 저녁",
               "en": "this evening"
@@ -153910,7 +153910,7 @@
             "sentences": [
               {
                 "sentence": "今夕の会合は都合により中止になりました。",
-                "kana": "<ruby>今<rt>こん</rt></ruby><ruby>夕<rt>ゆう</rt></ruby>の<ruby>会<rt>かい</rt></ruby><ruby>合<rt>ごう</rt></ruby>は<ruby>都<rt>つ</rt></ruby><ruby>合<rt>ごう</rt></ruby>により<ruby>中<rt>ちゅう</rt></ruby><ruby>止<rt>し</rt></ruby>になりました。",
+                "kana": "<ruby>今<rt>こん</rt></ruby><ruby>夕<rt>せき</rt></ruby>の<ruby>会<rt>かい</rt></ruby><ruby>合<rt>ごう</rt></ruby>は<ruby>都<rt>つ</rt></ruby><ruby>合<rt>ごう</rt></ruby>により<ruby>中<rt>ちゅう</rt></ruby><ruby>止<rt>し</rt></ruby>になりました。",
                 "meaning": {
                   "ko": "오늘 저녁 모임은 사정으로 인해 취소되었습니다.",
                   "en": "This evening's meeting has been canceled due to circumstances."
@@ -174852,7 +174852,7 @@
         "examples": [
           {
             "word": "体のいい言葉",
-            "kana": "<ruby>体<rt>からだ</rt></ruby>のいい<ruby>言<rt>こと</rt></ruby><ruby>葉<rt>ば</rt></ruby>",
+            "kana": "<ruby>体<rt>てい</rt></ruby>のいい<ruby>言<rt>こと</rt></ruby><ruby>葉<rt>ば</rt></ruby>",
             "meaning": {
               "ko": "그럴듯한 말",
               "en": "glib/euphemistic words"
@@ -174860,7 +174860,7 @@
             "sentences": [
               {
                 "sentence": "彼の説明は体のいい言葉にすぎない。",
-                "kana": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>説<rt>せつ</rt></ruby><ruby>明<rt>めい</rt></ruby>は<ruby>体<rt>からだ</rt></ruby>のいい<ruby>言<rt>こと</rt></ruby><ruby>葉<rt>ば</rt></ruby>にすぎない。",
+                "kana": "<ruby>彼<rt>かれ</rt></ruby>の<ruby>説<rt>せつ</rt></ruby><ruby>明<rt>めい</rt></ruby>は<ruby>体<rt>てい</rt></ruby>のいい<ruby>言<rt>こと</rt></ruby><ruby>葉<rt>ば</rt></ruby>にすぎない。",
                 "meaning": {
                   "ko": "그의 설명은 그럴듯한 말에 불과하다.",
                   "en": "His explanation is nothing but a glib phrase."
@@ -174870,7 +174870,7 @@
           },
           {
             "word": "体のいい詐欺",
-            "kana": "<ruby>体<rt>からだ</rt></ruby>のいい<ruby>詐<rt>さ</rt></ruby><ruby>欺<rt>ぎ</rt></ruby>",
+            "kana": "<ruby>体<rt>てい</rt></ruby>のいい<ruby>詐<rt>さ</rt></ruby><ruby>欺<rt>ぎ</rt></ruby>",
             "meaning": {
               "ko": "그럴듯한 사기",
               "en": "a scam disguised as something plausible"
@@ -174878,7 +174878,7 @@
             "sentences": [
               {
                 "sentence": "ネットでよくある体のいい詐欺に気をつけてください。",
-                "kana": "ネットでよくある<ruby>体<rt>からだ</rt></ruby>のいい<ruby>詐<rt>さ</rt></ruby><ruby>欺<rt>ぎ</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけてください。",
+                "kana": "ネットでよくある<ruby>体<rt>てい</rt></ruby>のいい<ruby>詐<rt>さ</rt></ruby><ruby>欺<rt>ぎ</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけてください。",
                 "meaning": {
                   "ko": "인터넷에서 흔한 그럴듯한 사기에 주의하세요.",
                   "en": "Be careful of scams that are dressed up to look plausible online."
@@ -174906,7 +174906,7 @@
           },
           {
             "word": "風体",
-            "kana": "<ruby>風<rt>ふう</rt></ruby><ruby>体<rt>たい</rt></ruby>",
+            "kana": "<ruby>風<rt>ふう</rt></ruby><ruby>体<rt>てい</rt></ruby>",
             "meaning": {
               "ko": "풍채",
               "en": "appearance; look"
@@ -186175,7 +186175,7 @@
         "examples": [
           {
             "word": "世界中",
-            "kana": "<ruby>世<rt>せ</rt></ruby><ruby>界<rt>かい</rt></ruby><ruby>中<rt>ちゅう</rt></ruby>",
+            "kana": "<ruby>世<rt>せ</rt></ruby><ruby>界<rt>かい</rt></ruby><ruby>中<rt>じゅう</rt></ruby>",
             "meaning": {
               "ko": "전 세계",
               "en": "all over the world"
@@ -186193,7 +186193,7 @@
           },
           {
             "word": "会社中",
-            "kana": "<ruby>会<rt>かい</rt></ruby><ruby>社<rt>しゃ</rt></ruby><ruby>中<rt>ちゅう</rt></ruby>",
+            "kana": "<ruby>会<rt>かい</rt></ruby><ruby>社<rt>しゃ</rt></ruby><ruby>中<rt>じゅう</rt></ruby>",
             "meaning": {
               "ko": "회사 전체",
               "en": "throughout the company"
@@ -186211,7 +186211,7 @@
           },
           {
             "word": "一日中",
-            "kana": "<ruby>一<rt>いち</rt></ruby><ruby>日<rt>にち</rt></ruby><ruby>中<rt>ちゅう</rt></ruby>",
+            "kana": "<ruby>一<rt>いち</rt></ruby><ruby>日<rt>にち</rt></ruby><ruby>中<rt>じゅう</rt></ruby>",
             "meaning": {
               "ko": "하루 종일",
               "en": "all day long"
@@ -186525,7 +186525,7 @@
           },
           {
             "word": "虫類",
-            "kana": "<ruby>虫<rt>むし</rt></ruby><ruby>類<rt>るい</rt></ruby>",
+            "kana": "<ruby>虫<rt>ちゅう</rt></ruby><ruby>類<rt>るい</rt></ruby>",
             "meaning": {
               "ko": "곤충류",
               "en": "insects (insect group)"
@@ -201476,7 +201476,7 @@
           },
           {
             "word": "度",
-            "kana": "<ruby>度<rt>ど</rt></ruby>",
+            "kana": "<ruby>度<rt>たび</rt></ruby>",
             "meaning": {
               "ko": "~번; ~때 (각각의 경우)",
               "en": "time; occasion"
@@ -206568,7 +206568,7 @@
         "examples": [
           {
             "word": "一味の頭",
-            "kana": "<ruby>一<rt>いち</rt></ruby><ruby>味<rt>み</rt></ruby>の<ruby>頭<rt>あたま</rt></ruby>",
+            "kana": "<ruby>一<rt>いち</rt></ruby><ruby>味<rt>み</rt></ruby>の<ruby>頭<rt>かしら</rt></ruby>",
             "meaning": {
               "ko": "일당의 우두머리",
               "en": "leader of the gang"
@@ -206576,7 +206576,7 @@
             "sentences": [
               {
                 "sentence": "警察は一味の頭を逮捕した。",
-                "kana": "<ruby>警<rt>けい</rt></ruby><ruby>察<rt>さつ</rt></ruby>は<ruby>一<rt>いち</rt></ruby><ruby>味<rt>み</rt></ruby>の<ruby>頭<rt>あたま</rt></ruby>を<ruby>逮<rt>たい</rt></ruby><ruby>捕<rt>ほ</rt></ruby>した。",
+                "kana": "<ruby>警<rt>けい</rt></ruby><ruby>察<rt>さつ</rt></ruby>は<ruby>一<rt>いち</rt></ruby><ruby>味<rt>み</rt></ruby>の<ruby>頭<rt>かしら</rt></ruby>を<ruby>逮<rt>たい</rt></ruby><ruby>捕<rt>ほ</rt></ruby>した。",
                 "meaning": {
                   "ko": "경찰은 일당의 우두머리를 체포했다.",
                   "en": "The police arrested the leader of the gang."
@@ -206586,7 +206586,7 @@
           },
           {
             "word": "頭",
-            "kana": "<ruby>頭<rt>あたま</rt></ruby>",
+            "kana": "<ruby>頭<rt>かしら</rt></ruby>",
             "meaning": {
               "ko": "머리; 우두머리",
               "en": "head; leader"
@@ -212273,7 +212273,7 @@
           },
           {
             "word": "七日",
-            "kana": "<ruby>七<rt>なな</rt></ruby><ruby>日<rt>にち</rt></ruby>",
+            "kana": "<ruby>七<rt>なの</rt></ruby><ruby>日<rt>か</rt></ruby>",
             "meaning": {
               "ko": "이레; 7일",
               "en": "seven days; the seventh day"
@@ -228310,7 +228310,7 @@
           },
           {
             "word": "八分",
-            "kana": "<ruby>八<rt>はち</rt></ruby><ruby>分<rt>ふん</rt></ruby>",
+            "kana": "<ruby>八<rt>はち</rt></ruby><ruby>分<rt>ぶ</rt></ruby>",
             "meaning": {
               "ko": "8할",
               "en": "eighty percent"
@@ -228319,7 +228319,7 @@
           },
           {
             "word": "七分",
-            "kana": "<ruby>七<rt>なな</rt></ruby><ruby>分<rt>ふん</rt></ruby>",
+            "kana": "<ruby>七<rt>しち</rt></ruby><ruby>分<rt>ぶ</rt></ruby>",
             "meaning": {
               "ko": "7할",
               "en": "seventy percent"
@@ -228337,7 +228337,7 @@
           },
           {
             "word": "五分",
-            "kana": "<ruby>五<rt>ご</rt></ruby><ruby>分<rt>ふん</rt></ruby>",
+            "kana": "<ruby>五<rt>ご</rt></ruby><ruby>分<rt>ぶ</rt></ruby>",
             "meaning": {
               "ko": "5할",
               "en": "fifty percent"
@@ -231131,7 +231131,7 @@
         "examples": [
           {
             "word": "歩",
-            "kana": "<ruby>歩<rt>ほ</rt></ruby>",
+            "kana": "<ruby>歩<rt>ふ</rt></ruby>",
             "meaning": {
               "ko": "졸",
               "en": "pawn"
@@ -232855,15 +232855,6 @@
             "meaning": {
               "ko": "법주",
               "en": "head priest"
-            },
-            "sentences": []
-          },
-          {
-            "word": "法界",
-            "kana": "<ruby>法<rt>ほう</rt></ruby><ruby>界<rt>かい</rt></ruby>",
-            "meaning": {
-              "ko": "법계",
-              "en": "universe"
             },
             "sentences": []
           }

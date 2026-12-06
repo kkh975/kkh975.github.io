@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.2",
   "data": [
     {
       "id": 1,
@@ -4003,11 +4003,6 @@
             "kana": "なが(い)",
             "romaji": "naga(i)",
             "isPrimary": true
-          },
-          {
-            "kana": "なが(이)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -7819,11 +7814,6 @@
             "kana": "お(りる)",
             "romaji": "o(riru)",
             "isPrimary": false
-          },
-          {
-            "kana": "오(りる)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -8457,11 +8447,6 @@
             "kana": "は(て)",
             "romaji": "ha(te)",
             "isPrimary": false
-          },
-          {
-            "kana": "는(て)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -8758,11 +8743,6 @@
             "kana": "なつ",
             "romaji": "natsu",
             "isPrimary": true
-          },
-          {
-            "kana": "나つ",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -8898,11 +8878,6 @@
             "kana": "に",
             "romaji": "ni",
             "isPrimary": true
-          },
-          {
-            "kana": "에",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": ""
@@ -10994,11 +10969,6 @@
             "kana": "うみ",
             "romaji": "umi",
             "isPrimary": true
-          },
-          {
-            "kana": "う미",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -22508,11 +22478,6 @@
             "kana": "もと(める)",
             "romaji": "moto(meru)",
             "isPrimary": true
-          },
-          {
-            "kana": "도(める)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -22634,11 +22599,6 @@
             "kana": "な(く)",
             "romaji": "na(ku)",
             "isPrimary": true
-          },
-          {
-            "kana": "나(く)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -27338,16 +27298,6 @@
             "kana": "にが(る)",
             "romaji": "niga(ru)",
             "isPrimary": false
-          },
-          {
-            "kana": "에가(い)",
-            "romaji": "",
-            "isPrimary": false
-          },
-          {
-            "kana": "에가(る)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -27628,11 +27578,6 @@
             "kana": "くう",
             "romaji": "kuu",
             "isPrimary": true
-          },
-          {
-            "kana": "く우",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": ""
@@ -28625,11 +28570,6 @@
             "kana": "あに",
             "romaji": "ani",
             "isPrimary": true
-          },
-          {
-            "kana": "아니",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -31215,11 +31155,6 @@
             "kana": "いさぎよ(い)",
             "romaji": "isagiyo(i)",
             "isPrimary": true
-          },
-          {
-            "kana": "이さぎよ(い)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -34243,11 +34178,6 @@
             "kana": "かた(い)",
             "romaji": "kata(i)",
             "isPrimary": false
-          },
-          {
-            "kana": "か타(まる)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -37269,11 +37199,6 @@
           {
             "kana": "しあわ(せ)",
             "romaji": "shiawa(se)",
-            "isPrimary": false
-          },
-          {
-            "kana": "さいわ(이)",
-            "romaji": "",
             "isPrimary": false
           }
         ],
@@ -43024,11 +42949,6 @@
             "kana": "こま(かい)",
             "romaji": "koma(kai)",
             "isPrimary": false
-          },
-          {
-            "kana": "こ마(かい)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -43090,11 +43010,6 @@
             "kana": "な",
             "romaji": "na",
             "isPrimary": true
-          },
-          {
-            "kana": "나",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": ""
@@ -45674,11 +45589,6 @@
             "kana": "うぶ",
             "romaji": "ubu",
             "isPrimary": false
-          },
-          {
-            "kana": "う(마れる)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -45816,26 +45726,6 @@
           {
             "kana": "ち(らかす)",
             "romaji": "chi(rakasu)",
-            "isPrimary": false
-          },
-          {
-            "kana": "치(る)",
-            "romaji": "",
-            "isPrimary": false
-          },
-          {
-            "kana": "치(라스)",
-            "romaji": "",
-            "isPrimary": false
-          },
-          {
-            "kana": "치(라카스)",
-            "romaji": "",
-            "isPrimary": false
-          },
-          {
-            "kana": "치(라카루)",
-            "romaji": "",
             "isPrimary": false
           }
         ],
@@ -48397,11 +48287,6 @@
             "kana": "は",
             "romaji": "ha",
             "isPrimary": true
-          },
-          {
-            "kana": "은",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -49693,11 +49578,6 @@
             "kana": "なお(す)",
             "romaji": "nao(su)",
             "isPrimary": false
-          },
-          {
-            "kana": "なお(스)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -49991,11 +49871,6 @@
             "kana": "や(める)",
             "romaji": "ya(meru)",
             "isPrimary": true
-          },
-          {
-            "kana": "야(める)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -50421,11 +50296,6 @@
             "kana": "しち",
             "romaji": "shichi",
             "isPrimary": true
-          },
-          {
-            "kana": "し치",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": ""
@@ -50445,11 +50315,6 @@
           {
             "kana": "なの",
             "romaji": "nano",
-            "isPrimary": false
-          },
-          {
-            "kana": "나노",
-            "romaji": "",
             "isPrimary": false
           }
         ],
@@ -51247,11 +51112,6 @@
             "kana": "やしろ",
             "romaji": "yashiro",
             "isPrimary": true
-          },
-          {
-            "kana": "야시로",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -53112,11 +52972,6 @@
           {
             "kana": "さか",
             "romaji": "saka",
-            "isPrimary": false
-          },
-          {
-            "kana": "사카",
-            "romaji": "",
             "isPrimary": false
           }
         ],
@@ -56138,16 +55993,6 @@
             "kana": "やど(す)",
             "romaji": "yado(su)",
             "isPrimary": false
-          },
-          {
-            "kana": "야도(る)",
-            "romaji": "",
-            "isPrimary": false
-          },
-          {
-            "kana": "야도(す)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -57793,11 +57638,6 @@
             "kana": "あつ(い)",
             "romaji": "atsu(i)",
             "isPrimary": true
-          },
-          {
-            "kana": "あつ(이)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -61435,11 +61275,6 @@
             "kana": "のぼ(せる)",
             "romaji": "nobo(seru)",
             "isPrimary": false
-          },
-          {
-            "kana": "의(ぼる)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -62088,11 +61923,6 @@
             "kana": "ば",
             "romaji": "ba",
             "isPrimary": true
-          },
-          {
-            "kana": "바",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": ""
@@ -67480,17 +67310,7 @@
             "isPrimary": false
           },
           {
-            "kana": "う(마れる)",
-            "romaji": "",
-            "isPrimary": false
-          },
-          {
-            "kana": "な마",
-            "romaji": "",
-            "isPrimary": false
-          },
-          {
-            "kana": "오우",
+            "kana": "お(う)",
             "romaji": "",
             "isPrimary": false
           }
@@ -67566,16 +67386,6 @@
           {
             "kana": "な(す)",
             "romaji": "na(su)",
-            "isPrimary": false
-          },
-          {
-            "kana": "나(る)",
-            "romaji": "",
-            "isPrimary": false
-          },
-          {
-            "kana": "나(す)",
-            "romaji": "",
             "isPrimary": false
           }
         ],
@@ -69587,11 +69397,6 @@
             "kana": "こく",
             "romaji": "koku",
             "isPrimary": false
-          },
-          {
-            "kana": "しゃк",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -69658,11 +69463,6 @@
           {
             "kana": "しゃく",
             "romaji": "shaku",
-            "isPrimary": false
-          },
-          {
-            "kana": "しゃк",
-            "romaji": "",
             "isPrimary": false
           }
         ],
@@ -69745,11 +69545,6 @@
           {
             "kana": "しゃく",
             "romaji": "shaku",
-            "isPrimary": false
-          },
-          {
-            "kana": "しゃк",
-            "romaji": "",
             "isPrimary": false
           }
         ],
@@ -71665,11 +71460,6 @@
             "kana": "あさ(い)",
             "romaji": "asa(i)",
             "isPrimary": true
-          },
-          {
-            "kana": "아사(い)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -77398,11 +77188,6 @@
             "kana": "がわ",
             "romaji": "gawa",
             "isPrimary": true
-          },
-          {
-            "kana": "가와",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -79010,11 +78795,6 @@
             "kana": "からだ",
             "romaji": "karada",
             "isPrimary": true
-          },
-          {
-            "kana": "から다",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -84268,11 +84048,6 @@
             "kana": "ちゅう",
             "romaji": "chuu",
             "isPrimary": true
-          },
-          {
-            "kana": "빌,바다 한가운데",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": ""
@@ -84283,11 +84058,6 @@
             "kana": "おき",
             "romaji": "oki",
             "isPrimary": true
-          },
-          {
-            "kana": "🌊",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -86744,11 +86514,6 @@
             "kana": "じき",
             "romaji": "jiki",
             "isPrimary": false
-          },
-          {
-            "kana": "ちょ크",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -88178,11 +87943,6 @@
           {
             "kana": "さだ(か)",
             "romaji": "sada(ka)",
-            "isPrimary": false
-          },
-          {
-            "kana": "さ다(める)",
-            "romaji": "",
             "isPrimary": false
           }
         ],
@@ -90306,11 +90066,6 @@
             "kana": "ころ(ぶ)",
             "romaji": "koro(bu)",
             "isPrimary": false
-          },
-          {
-            "kana": "ころ(가す)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -90963,11 +90718,6 @@
             "kana": "みやこ",
             "romaji": "miyako",
             "isPrimary": true
-          },
-          {
-            "kana": "み야코",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -98763,11 +98513,6 @@
             "kana": "やぶ(れる)",
             "romaji": "yabu(reru)",
             "isPrimary": true
-          },
-          {
-            "kana": "야부(れる)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -100210,13 +99955,7 @@
         ]
       },
       "onyomi": {
-        "readings": [
-          {
-            "kana": "상자",
-            "romaji": "",
-            "isPrimary": false
-          }
-        ],
+        "readings": [],
         "description": ""
       },
       "kunyomi": {
@@ -100225,11 +99964,6 @@
             "kana": "はこ",
             "romaji": "hako",
             "isPrimary": true
-          },
-          {
-            "kana": "📦",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -100338,13 +100072,7 @@
         ]
       },
       "onyomi": {
-        "readings": [
-          {
-            "kana": "밭",
-            "romaji": "",
-            "isPrimary": false
-          }
-        ],
+        "readings": [],
         "description": ""
       },
       "kunyomi": {
@@ -100357,11 +100085,6 @@
           {
             "kana": "はたけ",
             "romaji": "hatake",
-            "isPrimary": false
-          },
-          {
-            "kana": "🌾",
-            "romaji": "",
             "isPrimary": false
           }
         ],
@@ -105233,16 +104956,6 @@
             "kana": "やまい",
             "romaji": "yamai",
             "isPrimary": false
-          },
-          {
-            "kana": "야(む)",
-            "romaji": "",
-            "isPrimary": false
-          },
-          {
-            "kana": "야마이",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -105894,11 +105607,6 @@
           {
             "kana": "ふう",
             "romaji": "fuu",
-            "isPrimary": false
-          },
-          {
-            "kana": "ふ우",
-            "romaji": "",
             "isPrimary": false
           }
         ],
@@ -106804,11 +106512,6 @@
             "kana": "ふう",
             "romaji": "fuu",
             "isPrimary": false
-          },
-          {
-            "kana": "ふ우",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -107664,11 +107367,6 @@
             "kana": "ふく",
             "romaji": "fuku",
             "isPrimary": true
-          },
-          {
-            "kana": "ふ크",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": ""
@@ -110400,11 +110098,6 @@
             "kana": "へん",
             "romaji": "hen",
             "isPrimary": true
-          },
-          {
-            "kana": "변하다,이상하다",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": ""
@@ -110419,11 +110112,6 @@
           {
             "kana": "か(える)",
             "romaji": "ka(eru)",
-            "isPrimary": false
-          },
-          {
-            "kana": "🌀",
-            "romaji": "",
             "isPrimary": false
           }
         ],
@@ -113783,11 +113471,6 @@
             "kana": "のぞ(む)",
             "romaji": "nozo(mu)",
             "isPrimary": true
-          },
-          {
-            "kana": "의ぞ(む)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -116422,11 +116105,6 @@
             "kana": "み",
             "romaji": "mi",
             "isPrimary": true
-          },
-          {
-            "kana": "맛,의미",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": ""
@@ -116441,11 +116119,6 @@
           {
             "kana": "あじ(わう)",
             "romaji": "aji(wau)",
-            "isPrimary": false
-          },
-          {
-            "kana": "👅",
-            "romaji": "",
             "isPrimary": false
           }
         ],
@@ -117811,11 +117484,6 @@
             "kana": "な(らす)",
             "romaji": "na(rasu)",
             "isPrimary": false
-          },
-          {
-            "kana": "나(る)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -118645,11 +118313,6 @@
           {
             "kana": "ぼく",
             "romaji": "boku",
-            "isPrimary": false
-          },
-          {
-            "kana": "ぼк",
-            "romaji": "",
             "isPrimary": false
           }
         ],
@@ -119619,11 +119282,6 @@
             "kana": "ゆい",
             "romaji": "yui",
             "isPrimary": false
-          },
-          {
-            "kana": "ゆ우",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -120086,11 +119744,6 @@
             "kana": "ゆう",
             "romaji": "yuu",
             "isPrimary": true
-          },
-          {
-            "kana": "ゆ우",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": ""
@@ -120157,11 +119810,6 @@
             "kana": "う",
             "romaji": "u",
             "isPrimary": false
-          },
-          {
-            "kana": "ゆ우",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -120226,11 +119874,6 @@
             "kana": "ゆう",
             "romaji": "yuu",
             "isPrimary": true
-          },
-          {
-            "kana": "ゆ우",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": ""
@@ -120241,11 +119884,6 @@
             "kana": "いさ(む)",
             "romaji": "isa(mu)",
             "isPrimary": true
-          },
-          {
-            "kana": "い사(む)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -120651,11 +120289,6 @@
           {
             "kana": "ゆ",
             "romaji": "yu",
-            "isPrimary": false
-          },
-          {
-            "kana": "ゆ우",
-            "romaji": "",
             "isPrimary": false
           }
         ],
@@ -122843,11 +122476,6 @@
             "kana": "あ(びせる)",
             "romaji": "a(biseru)",
             "isPrimary": false
-          },
-          {
-            "kana": "아(びる)",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -124086,11 +123714,6 @@
             "kana": "り",
             "romaji": "ri",
             "isPrimary": true
-          },
-          {
-            "kana": "리",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": ""
@@ -124151,11 +123774,6 @@
             "kana": "り",
             "romaji": "ri",
             "isPrimary": true
-          },
-          {
-            "kana": "리",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": ""
@@ -124218,11 +123836,6 @@
             "kana": "り",
             "romaji": "ri",
             "isPrimary": true
-          },
-          {
-            "kana": "리",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": ""
@@ -124593,11 +124206,6 @@
             "kana": "りく",
             "romaji": "riku",
             "isPrimary": true
-          },
-          {
-            "kana": "리쿠",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": ""
@@ -124653,11 +124261,6 @@
           {
             "kana": "りゅう",
             "romaji": "ryuu",
-            "isPrimary": false
-          },
-          {
-            "kana": "리츠",
-            "romaji": "",
             "isPrimary": false
           }
         ],
@@ -125661,11 +125264,6 @@
             "kana": "りょう",
             "romaji": "ryou",
             "isPrimary": true
-          },
-          {
-            "kana": "리ょう",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": ""
@@ -127115,11 +126713,6 @@
             "kana": "れい",
             "romaji": "rei",
             "isPrimary": true
-          },
-          {
-            "kana": "레이",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": ""
@@ -127177,16 +126770,6 @@
             "kana": "らい",
             "romaji": "rai",
             "isPrimary": false
-          },
-          {
-            "kana": "레이",
-            "romaji": "",
-            "isPrimary": false
-          },
-          {
-            "kana": "라이",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": {
@@ -127242,11 +126825,6 @@
             "kana": "れい",
             "romaji": "rei",
             "isPrimary": true
-          },
-          {
-            "kana": "레이",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": ""
@@ -127286,11 +126864,6 @@
           {
             "kana": "さ(ます)",
             "romaji": "sa(masu)",
-            "isPrimary": false
-          },
-          {
-            "kana": "사(ます)",
-            "romaji": "",
             "isPrimary": false
           }
         ],
@@ -127484,11 +127057,6 @@
             "kana": "れい",
             "romaji": "rei",
             "isPrimary": true
-          },
-          {
-            "kana": "레이",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": ""
@@ -128058,11 +127626,6 @@
             "kana": "れつ",
             "romaji": "retsu",
             "isPrimary": true
-          },
-          {
-            "kana": "리츠",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": ""
@@ -128784,11 +128347,6 @@
             "kana": "ろ",
             "romaji": "ro",
             "isPrimary": true
-          },
-          {
-            "kana": "로",
-            "romaji": "",
-            "isPrimary": false
           }
         ],
         "description": ""
@@ -129772,26 +129330,6 @@
           {
             "kana": "なご(やか)",
             "romaji": "nago(yaka)",
-            "isPrimary": false
-          },
-          {
-            "kana": "야와(らぐ)",
-            "romaji": "",
-            "isPrimary": false
-          },
-          {
-            "kana": "야와(らげる)",
-            "romaji": "",
-            "isPrimary": false
-          },
-          {
-            "kana": "나고(む)",
-            "romaji": "",
-            "isPrimary": false
-          },
-          {
-            "kana": "나고(やか)",
-            "romaji": "",
             "isPrimary": false
           }
         ],

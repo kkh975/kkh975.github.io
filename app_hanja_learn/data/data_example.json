@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "data": [
     {
   "id": 1,
@@ -219094,15 +219094,6 @@
       {
         "kana": "はん",
         "examples": [
-          {
-            "word": "京阪神 \"",
-            "kana": "<ruby>京<rt>けい</rt></ruby><ruby>阪<rt>はん</rt></ruby><ruby>神<rt>しん</rt></ruby> \"",
-            "meaning": {
-              "ko": "교토",
-              "en": ""
-            },
-            "sentences": []
-          },
           {
             "word": "阪神",
             "kana": "<ruby>阪<rt>はん</rt></ruby><ruby>神<rt>しん</rt></ruby>",

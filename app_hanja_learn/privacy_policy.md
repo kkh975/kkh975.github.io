@@ -1,6 +1,6 @@
 # Hanjabelle App Privacy Policy
 
-**Last updated: 2026-05-06**
+**Last updated: 2026-12-10**
 
 This Privacy Policy applies to the Hanjabelle app (hereinafter referred to as the "Application"), created by the Service Provider as a commercial service.
 The Application is provided "AS IS" for use.
@@ -17,6 +17,10 @@ The Application collects information when you download and use it. This may incl
 - The operating system used on your mobile device
 
 The Application does not gather precise location information but may collect approximate location data.
+
+**Feedback and Error Reports**
+
+Only when you choose to send a suggestion or error report, the Application transmits the content you entered, the reply email address (only if you provide one), the app version, operating system version, language setting, an anonymous in-app user ID, and, for content reports, the kanji, word, or example sentence you are reporting. This information is used only to review and respond to your report.
 
 **Use of Location Data**
 
@@ -46,6 +50,8 @@ The Application uses third-party services which have their own Privacy Policies:
 - AdMob
 - Google Analytics for Firebase
 - Firebase Crashlytics
+- Supabase (receives feedback and error reports)
+- Resend (delivers feedback and error reports by email)
 
 **Information Disclosure**
 

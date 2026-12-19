@@ -1,6 +1,6 @@
 # Terms and Conditions for Don't Know Grammar App
 
-**Last updated: 2026-05-06**
+**Last updated: 2026-08-24**
 
 These Terms and Conditions apply to the Don't Know Grammar app (hereinafter referred to as the "Application"), created by the Service Provider as a commercial service. By downloading or using the Application, you agree to these Terms. Please read them carefully.
 
@@ -88,8 +88,9 @@ The Application offers a subscription-based premium plan. By subscribing, you ag
 **Premium Features Include**
 
 - **Ad-Free Experience:** Remove all ads for uninterrupted learning.
-- **Unlimited Questions:** Access all sections without daily limits.
-- **All Sections Unlocked:** Study any grammar topic at any time.
+- **Unlimited Daily Sessions:** Study grammar and idioms without the one-session-per-day limit.
+- **All Sections Unlocked:** Study any grammar section or idiom category at any time.
+- **Full Idiom Audio:** Download native-speaker audio for offline listening and background playback.
 
 **Payment**
 

@@ -1,6 +1,6 @@
 # Don't Know Grammar App Privacy Policy
 
-**Last updated: 2026-05-06**
+**Last updated: 2026-08-24**
 
 This Privacy Policy applies to the Don't Know Grammar app (hereinafter referred to as the "Application"), created by the Service Provider as a commercial service.
 The Application is provided "AS IS" for use.
@@ -106,8 +106,9 @@ Due to the nature of digital subscription services, payments processed for a sub
 **Premium Features Include**
 
 - **Ad-Free Experience:** Remove all ads for uninterrupted learning.
-- **Unlimited Questions:** Access all sections without daily limits.
-- **All Sections Unlocked:** Study any grammar topic at any time.
+- **Unlimited Daily Sessions:** Study grammar and idioms without the one-session-per-day limit.
+- **All Sections Unlocked:** Study any grammar section or idiom category at any time.
+- **Full Idiom Audio:** Download native-speaker audio for offline listening and background playback.
 
 ---
 

@@ -1,242 +1,432 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>한자벨 Hanjabelle | 일본어 한자 공부, 상용한자 2,136자</title>
-  <meta name="description" content="일본어 한자 공부를 매일 즐겁게. 한자벨에서 상용한자 2,136자를 획순 따라 쓰기, 음독·훈독, 맞춤 복습과 퀴즈로 익히고 학습 기록을 쌓아 보세요. iPhone 및 iPad 앱.">
-  <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#fffbf5">
-  <meta name="apple-itunes-app" content="app-id=6757230655">
-  <link rel="canonical" href="https://kkh975.github.io/app_hanja_learn/index.html">
-  <link rel="icon" href="assets/favicon.ico" sizes="any">
-  <link rel="apple-touch-icon" href="assets/icon.png">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="ko_KR">
-  <meta property="og:site_name" content="한자벨 Hanjabelle">
-  <meta property="og:title" content="한자벨 | 매일 한 글자씩, 일본어 한자와 친해져요">
-  <meta property="og:description" content="상용한자 2,136자, 따라 쓰기부터 복습과 퀴즈까지. 나만의 한자 학습 기록을 만들어 보세요.">
-  <meta property="og:url" content="https://kkh975.github.io/app_hanja_learn/index.html">
-  <meta property="og:image" content="https://kkh975.github.io/app_hanja_learn/assets/social.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="한자벨의 붓 캐릭터와 일본어 한자 학습 소개">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="한자벨 | 일본어 한자 공부">
-  <meta name="twitter:description" content="상용한자 2,136자, 매일 한 글자씩 즐겁게 익혀 보세요.">
-  <meta name="twitter:image" content="https://kkh975.github.io/app_hanja_learn/assets/social.jpg">
-  <meta name="twitter:image:alt" content="한자벨의 붓 캐릭터와 일본어 한자 학습 소개">
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "MobileApplication",
-    "name": "한자벨",
-    "alternateName": "Hanjabelle",
-    "description": "일본어 상용한자 2,136자를 획순 따라 쓰기, 음독과 훈독, 맞춤 학습, 복습 및 퀴즈로 익히는 한국어 교육 앱.",
-    "applicationCategory": "EducationalApplication",
-    "operatingSystem": "iOS, iPadOS",
-    "inLanguage": "ko",
-    "url": "https://kkh975.github.io/app_hanja_learn/index.html",
-    "downloadUrl": "https://apps.apple.com/kr/app/id6757230655",
-    "image": "https://kkh975.github.io/app_hanja_learn/assets/icon.png",
-    "screenshot": [
-      "https://kkh975.github.io/app_hanja_learn/assets/writing.webp",
-      "https://kkh975.github.io/app_hanja_learn/assets/history.webp",
-      "https://kkh975.github.io/app_hanja_learn/assets/curation.webp",
-      "https://kkh975.github.io/app_hanja_learn/assets/quiz.webp"
-    ],
-    "offers": { "@type": "Offer", "price": 0, "priceCurrency": "KRW" }
-  }
-  </script>
-  <style>
-    :root {
-      color-scheme: light;
-      --paper: #fffbf5;
-      --ink: #35271f;
-      --muted: #75665b;
-      --primary: #c2562e;
-      --primary-dark: #a64322;
-      --line: #e9ded2;
-      --peach: #f7e7dc;
-    }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
-      line-height: 1.65;
-      word-break: keep-all;
-      -webkit-font-smoothing: antialiased;
-    }
-    img { display: block; max-width: 100%; height: auto; }
-    a { color: inherit; text-decoration: none; }
-    a:focus-visible { outline: 3px solid var(--primary); outline-offset: 5px; }
-    h1, h2, h3, p { margin: 0; }
-    h1, h2, h3 { line-height: 1.25; letter-spacing: -.045em; }
-    .wrap { width: min(1120px, calc(100% - 64px)); margin-inline: auto; }
-    .site-header { padding: 25px 0; }
-    .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-    .brand { display: inline-flex; align-items: center; gap: 11px; font-size: 21px; font-weight: 800; letter-spacing: -.05em; }
-    .brand img { width: 40px; height: 40px; border-radius: 11px; }
-    .nav-links { display: flex; align-items: center; gap: 28px; font-size: 14px; font-weight: 650; }
-    .nav-links > a:first-child { color: var(--muted); }
-    .button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; background: var(--primary); color: white; border-radius: 15px; padding: 15px 23px; font-weight: 750; line-height: 1.3; transition: background .18s, transform .18s; }
-    .button:hover { background: var(--primary-dark); transform: translateY(-2px); }
-    .button.small { padding: 10px 17px; border-radius: 11px; }
-    .button svg { width: 21px; height: 21px; flex-shrink: 0; }
-    .hero { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 42px; padding: 48px 0 78px; }
-    .eyebrow { font-weight: 750; color: var(--primary-dark); font-size: 15px; margin-bottom: 18px; }
-    h1 { font-size: clamp(40px, 5.15vw, 67px); font-weight: 850; line-height: 1.18; }
-    h1 span { color: var(--primary); }
-    .hero-copy > p:not(.eyebrow) { font-size: 17px; color: var(--muted); max-width: 390px; margin: 24px 0 30px; }
-    .store-note { display: block; color: var(--muted); font-size: 13px; margin-top: 12px; }
-    .hero-art { min-height: 530px; position: relative; overflow: hidden; isolation: isolate; background: #ecd2c0; border-radius: 36px; display: flex; justify-content: center; align-items: center; }
-    .hero-art::before { content: ""; position: absolute; width: 410px; height: 410px; border-radius: 50%; background: #f7e8d9; top: 48px; right: -32px; z-index: -1; }
-    .hero-art::after { content: ""; position: absolute; width: 560px; height: 210px; border-radius: 50%; background: #e1bca5; bottom: -140px; left: -30px; z-index: -1; }
-    .phone { border: 7px solid #3e322c; border-radius: 32px; overflow: hidden; background: var(--paper); box-shadow: 0 18px 35px #5a342b26; }
-    .phone img { width: 100%; height: auto; }
-    .hero-phone { width: 218px; margin: 25px 0 25px 108px; transform: rotate(5deg); }
-    .mascot { position: absolute; width: 43%; left: 4%; bottom: 36px; filter: drop-shadow(0 10px 8px #56351f1c); }
-    .art-mark { position: absolute; top: 27px; left: 30px; font-size: 18px; color: #8c4a31; font-weight: 800; letter-spacing: .04em; }
-    .feature-intro { text-align: center; margin-bottom: 35px; }
-    .feature-intro h2 { font-size: clamp(30px, 4vw, 46px); font-weight: 850; }
-    .feature-intro p { color: var(--muted); margin-top: 12px; font-size: 17px; }
-    .features { padding: 76px 0 90px; border-top: 1px solid var(--line); }
-    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-    .card { min-width: 0; background: #fff; border: 1px solid var(--line); border-radius: 25px; overflow: hidden; }
-    .card-copy { padding: 25px 25px 22px; min-height: 145px; }
-    .card h3 { font-size: 23px; font-weight: 800; }
-    .card p { font-size: 15px; color: var(--muted); line-height: 1.6; margin-top: 10px; }
-    .card-visual { height: 298px; overflow: hidden; display: flex; justify-content: center; padding: 24px 30px 0; background: #f6e9df; }
-    .card:nth-child(2) .card-visual { background: #f3e4c9; }
-    .card:nth-child(3) .card-visual { background: #eaded2; }
-    .card-visual .phone { width: 204px; height: fit-content; border-width: 6px; border-radius: 25px; }
-    .closing { display: flex; align-items: center; justify-content: space-between; gap: 40px; border-radius: 30px; padding: 50px 58px; background: #3b2b23; color: #fffaf2; overflow: hidden; }
-    .closing h2 { font-size: clamp(28px, 3.5vw, 40px); line-height: 1.35; }
-    .closing p { color: #e0cbbd; margin-top: 12px; font-size: 16px; }
-    .closing .button { flex-shrink: 0; }
-    .footer { padding: 32px 0 40px; display: flex; align-items: center; justify-content: space-between; gap: 16px; color: var(--muted); font-size: 13px; }
-    .footer .brand { color: var(--ink); font-size: 16px; }
-    .footer .brand img { width: 30px; height: 30px; border-radius: 8px; }
-    @media (max-width: 900px) {
-      .hero { gap: 25px; }
-      .hero-art { min-height: 460px; }
-      .hero-phone { width: 186px; margin-left: 42px; }
-      .card-copy { padding: 23px 18px; min-height: 155px; }
-      .card h3 { font-size: 21px; }
-      .card-visual { padding: 20px 16px 0; height: 245px; }
-    }
-    @media (max-width: 680px) {
-      .wrap { width: calc(100% - 36px); }
-      .site-header { padding: 17px 0; }
-      .brand { font-size: 19px; gap: 8px; }
-      .brand img { width: 35px; height: 35px; }
-      .nav-links { gap: 0; }
-      .nav-links > a:first-child { display: none; }
-      .button.small { font-size: 13px; }
-      .hero { grid-template-columns: 1fr; gap: 27px; padding: 29px 0 49px; }
-      .hero-copy { text-align: center; }
-      .hero-copy > p:not(.eyebrow) { margin: 18px auto 23px; font-size: 16px; }
-      h1 { font-size: clamp(36px, 9vw, 51px); }
-      .eyebrow { margin-bottom: 12px; font-size: 14px; }
-      .hero-art { min-height: 388px; border-radius: 26px; }
-      .hero-phone { width: 166px; margin-left: 65px; border-radius: 25px; border-width: 5px; }
-      .mascot { width: 43%; bottom: 22px; }
-      .art-mark { top: 18px; left: 21px; font-size: 15px; }
-      .features { padding: 48px 0; }
-      .feature-intro { margin-bottom: 25px; }
-      .feature-intro p { font-size: 15px; }
-      .cards { grid-template-columns: 1fr; gap: 17px; }
-      .card { display: grid; grid-template-columns: 1fr 44%; min-height: 223px; }
-      .card-copy { min-height: auto; align-self: center; padding: 18px 13px 18px 18px; }
-      .card-visual { height: 100%; min-height: 223px; padding: 17px 9px 0; }
-      .card-visual .phone { border-radius: 18px; border-width: 4px; width: 145px; }
-      .card p { font-size: 14px; }
-      .closing { flex-direction: column; align-items: flex-start; gap: 23px; padding: 32px 24px; border-radius: 25px; }
-      .footer { flex-wrap: wrap; padding: 24px 0; gap: 10px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .button { transition: none; }
-      .button:hover { transform: none; }
-    }
-  </style>
-</head>
-<body>
-  <header class="site-header">
-    <nav class="wrap nav" aria-label="주 메뉴">
-      <a class="brand" href="#top"><img src="assets/icon.png" width="40" height="40" alt="">한자벨</a>
-      <div class="nav-links">
-        <a href="#features">학습 방법</a>
-        <a class="button small" href="https://apps.apple.com/kr/app/id6757230655">앱 다운로드 ↗</a>
-      </div>
-    </nav>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>한자벨 Hanjabelle - 2,136자 상용한자 완주</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "hanja-primary": "#7C4DFF",
+              "hanja-dark": "#121212",
+              "hanja-gray": "#9E9E9E",
+              "hanja-accent": "#FF4081",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800&display=swap");
+      body {
+        font-family: "Noto Sans KR", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="bg-slate-50">
+    <!-- Hero Section -->
+    <section
+      id="hero-section"
+      class="bg-gradient-to-b from-white to-slate-50 py-12 px-4 md:py-20 md:px-8"
+    >
+      <div class="max-w-5xl mx-auto text-center">
+        <h1
+          id="hero-title"
+          class="text-5xl md:text-6xl lg:text-7xl font-bold text-hanja-dark mb-8 leading-tight"
+        >
+          2,136자 상용한자,<br />
+          <span class="text-hanja-primary">아름답게 완주하기</span>
+        </h1>
+        <p class="text-lg md:text-xl text-hanja-gray mb-4">
+          일본어 한자 학습, 어디서부터 시작할지 막막하셨나요?
+        </p>
+        <p class="text-base md:text-lg text-hanja-gray mb-10">
+          자동 복습부터 실전 테스트까지, 단계별로 완주를 돕는 한자벨과 함께하세요.
+        </p>
 
-  <main id="top">
-    <section class="wrap hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">일본어 상용한자 2,136자</p>
-        <h1 id="hero-title">매일 한 글자씩,<br>일본어 한자와<br><span>친해져요.</span></h1>
-        <p>직접 쓰고, 퀴즈로 익히고, 차곡차곡 기억해요. 한자벨과 나만의 학습 습관을 만들어 보세요.</p>
-        <a class="button" href="https://apps.apple.com/kr/app/id6757230655">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4"/></svg>
-          App Store에서 무료 다운로드
-        </a>
-        <small class="store-note">iPhone · iPad | 처음 7일은 로그인 없이 체험</small>
-      </div>
-      <div class="hero-art">
-        <span class="art-mark">Hanjabelle</span>
-        <div class="phone hero-phone"><img src="assets/writing.webp" width="646" height="1400" fetchpriority="high" alt="획순 안내를 따라 일본어 한자 물 수(水)를 쓰는 한자벨 학습 화면"></div>
-        <img class="mascot" src="assets/mascot.webp" width="560" height="514" alt="주황색 리본을 맨 한자벨 붓 캐릭터">
-      </div>
-    </section>
-
-    <section class="features" id="features" aria-labelledby="features-title">
-      <div class="wrap">
-        <div class="feature-intro">
-          <h2 id="features-title">오늘도 한자 한 걸음</h2>
-          <p>내 속도에 맞춰 익히고, 복습하고, 성취를 쌓아요.</p>
+        <div
+          id="hero-description-card"
+          class="bg-slate-100 rounded-2xl p-8 md:p-10 mb-10 max-w-3xl mx-auto border-2 border-slate-200"
+        >
+          <div
+            class="text-hanja-gray text-sm md:text-base leading-relaxed text-center space-y-3"
+          >
+            <p>
+              단순 암기가 아닌, 쓰기·스토리·연관 단어로 입체적으로 익혀 오래 기억되는 학습 경험을 제공합니다.
+            </p>
+            <p class="text-base md:text-lg font-bold text-hanja-dark">
+              설치 후 체험기에는 로그인 없이 모든 기능을 자유롭게 체험할 수 있어요.
+            </p>
+          </div>
         </div>
-        <div class="cards">
-          <article class="card">
-            <div class="card-copy">
-              <h3>나에게 맞춘 학습</h3>
-              <p>아는 글자는 건너뛰고, 음독·훈독과 뜻을 차근차근 익혀요.</p>
-            </div>
-            <div class="card-visual"><div class="phone"><img src="assets/curation.webp" width="646" height="1400" loading="lazy" decoding="async" alt="오늘 배울 한자와 음독, 훈독을 확인하는 맞춤 학습 목록"></div></div>
-          </article>
-          <article class="card">
-            <div class="card-copy">
-              <h3>퀴즈로 오래 기억</h3>
-              <p>따라 쓰기와 매칭 퀴즈, 자동 복습으로 배운 한자를 다시 떠올려요.</p>
-            </div>
-            <div class="card-visual"><div class="phone"><img src="assets/quiz.webp" width="646" height="1400" loading="lazy" decoding="async" alt="일본어 한자와 한국어 뜻을 연결하는 매칭 퀴즈"></div></div>
-          </article>
-          <article class="card">
-            <div class="card-copy">
-              <h3>차곡차곡 나의 기록</h3>
-              <p>학습한 한자를 날짜별로 확인하고 나만의 상용한자 도감을 채워요.</p>
-            </div>
-            <div class="card-visual"><div class="phone"><img src="assets/history.webp" width="646" height="1400" loading="lazy" decoding="async" alt="날짜별로 학습한 상용한자를 모아 보여주는 학습 타임라인"></div></div>
-          </article>
+
+        <div class="flex flex-col items-center gap-3">
+          <button
+            id="cta-start-hero"
+            class="bg-hanja-primary text-white px-8 py-3.5 rounded-lg font-semibold text-base hover:bg-purple-700 transition-all duration-200 flex items-center shadow-lg hover:shadow-xl"
+          >
+            무료로 시작하기
+            <svg
+              class="w-5 h-5 ml-2"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 5l7 7-7 7"
+              ></path>
+            </svg>
+          </button>
+          <p class="text-xs text-slate-500">신용카드 정보가 필요 없습니다.</p>
         </div>
       </div>
     </section>
 
-    <section class="wrap closing" aria-labelledby="closing-title">
-      <div>
-        <h2 id="closing-title">오늘의 한 글자가<br>내일의 자신감이 되도록.</h2>
-        <p>한자벨과 함께 일본어 한자 공부를 시작해 보세요.</p>
+    <!-- How it Works Section -->
+    <section
+      id="how-it-works-section"
+      class="bg-white py-16 px-4 md:py-24 md:px-8"
+    >
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+          <h2
+            id="how-title"
+            class="text-4xl md:text-5xl font-bold text-hanja-dark mb-4"
+          >
+            How it Works
+          </h2>
+          <p class="text-base md:text-lg text-hanja-gray">
+            자동 복습부터 테스트까지, 3단계로 완주하는 한자 학습
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+          <!-- Step 1 -->
+          <div
+            id="how-step-1"
+            class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-200 border border-slate-200"
+          >
+            <div class="flex items-start justify-start gap-3 mb-6">
+              <div
+                class="w-14 h-14 bg-purple-50 rounded-xl flex items-center justify-center"
+              >
+                <svg
+                  class="w-7 h-7 text-hanja-primary"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
+                  ></path>
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"
+                  ></path>
+                </svg>
+              </div>
+              <span
+                class="text-3xl leading-none font-extrabold text-hanja-primary"
+                >01</span
+              >
+            </div>
+            <h3 class="text-2xl font-bold text-hanja-dark mb-3">
+              내게 맞는 오늘의 리스트 선택
+            </h3>
+            <p class="text-sm text-hanja-gray leading-relaxed">
+              새로 배울 한자를 확인하고, 이미 아는 글자는 [이미 알고 있음]으로 바로 통과해 맞춤형 학습 리스트를 확정합니다.
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div
+            id="how-step-2"
+            class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-200 border border-slate-200"
+          >
+            <div class="flex items-start justify-start gap-3 mb-6">
+              <div
+                class="w-14 h-14 bg-purple-50 rounded-xl flex items-center justify-center"
+              >
+                <svg
+                  class="w-7 h-7 text-hanja-primary"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"
+                  ></path>
+                </svg>
+              </div>
+              <span
+                class="text-3xl leading-none font-extrabold text-hanja-primary"
+                >02</span
+              >
+            </div>
+            <h3 class="text-2xl font-bold text-hanja-dark mb-3">
+              플래시카드 → 매칭 → 4지선다
+            </h3>
+            <p class="text-sm text-hanja-gray leading-relaxed">
+              앞면(한자)·뒷면(의미) 카드로 익힌 뒤, 매칭 퀴즈와 4지선다로 차례로 실전 감각을 체크합니다.
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div
+            id="how-step-3"
+            class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-200 border border-slate-200"
+          >
+            <div class="flex items-start justify-start gap-3 mb-6">
+              <div
+                class="w-14 h-14 bg-purple-50 rounded-xl flex items-center justify-center"
+              >
+                <svg
+                  class="w-7 h-7 text-hanja-primary"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"
+                  ></path>
+                </svg>
+              </div>
+              <span
+                class="text-3xl leading-none font-extrabold text-hanja-primary"
+                >03</span
+              >
+            </div>
+            <h3 class="text-2xl font-bold text-hanja-dark mb-3">
+              도감 수집과 기록으로 동기 부여
+            </h3>
+            <p class="text-sm text-hanja-gray leading-relaxed">
+              학습 완료한 한자는 도감(Grid)에서 활성화되고, 날짜별 타임라인에 로그가 쌓여 진행 상황을 한눈에 볼 수 있습니다.
+            </p>
+          </div>
+        </div>
       </div>
-      <a class="button" href="https://apps.apple.com/kr/app/id6757230655">App Store에서 다운로드 ↗</a>
     </section>
-  </main>
-  <footer class="wrap footer">
-    <a class="brand" href="#top"><img src="assets/icon.png" width="30" height="30" alt="">한자벨 Hanjabelle</a>
-    <span>© Hanjabelle. All rights reserved.</span>
-  </footer>
-</body>
+
+    <!-- Features Section -->
+    <section
+      id="features-section"
+      class="bg-slate-50 py-16 px-4 md:py-24 md:px-8"
+    >
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-16">
+          <h2
+            id="features-title"
+            class="text-4xl md:text-5xl font-bold text-hanja-dark mb-4"
+          >
+            Features
+          </h2>
+          <p class="text-base md:text-lg text-hanja-gray">
+            입체적으로 익히고 오래 기억하는 한자 학습 경험
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-6xl mx-auto">
+          <!-- Feature 1 -->
+          <div
+            id="feature-1"
+            class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-200 border border-slate-200"
+          >
+            <div class="flex items-center justify-start mb-6">
+              <div
+                class="w-14 h-14 bg-purple-50 rounded-xl flex items-center justify-center relative"
+              >
+                <svg
+                  class="w-8 h-8 text-hanja-primary"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.746 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"
+                  ></path>
+                </svg>
+              </div>
+            </div>
+            <h3 class="text-2xl font-bold text-hanja-dark mb-3">
+              단계별 학습 플로우
+            </h3>
+            <p class="text-base md:text-lg text-hanja-gray leading-relaxed">
+              자동 복습 → 큐레이션 → 플래시카드 → 매칭 → 4지선다 → 완료까지 이어지는 구조로 누락 없이 반복 학습합니다.
+            </p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div
+            id="feature-2"
+            class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-200 border border-slate-200"
+          >
+            <div class="flex items-center justify-start mb-6">
+              <div
+                class="w-14 h-14 bg-purple-50 rounded-xl flex items-center justify-center relative"
+              >
+                <svg
+                  class="w-8 h-8 text-hanja-primary"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z"
+                  ></path>
+                </svg>
+              </div>
+            </div>
+            <h3 class="text-2xl font-bold text-hanja-dark mb-3">
+              도감 수집 시스템
+            </h3>
+            <p class="text-base md:text-lg text-hanja-gray leading-relaxed">
+              2,136자 상용한자 현황을 컬러로 표시해 달성도를 시각화하고, 활성화된 한자만 선명하게 확인합니다.
+            </p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div
+            id="feature-3"
+            class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-200 border border-slate-200"
+          >
+            <div class="flex items-center justify-start mb-6">
+              <div
+                class="w-14 h-14 bg-purple-50 rounded-xl flex items-center justify-center relative"
+              >
+                <svg
+                  class="w-8 h-8 text-hanja-primary"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                  ></path>
+                </svg>
+              </div>
+            </div>
+            <h3 class="text-2xl font-bold text-hanja-dark mb-3">
+              개별 한자 심화
+            </h3>
+            <p class="text-base md:text-lg text-hanja-gray leading-relaxed">
+              따라쓰기, 연상 스토리, 연관 단어, 음독/훈독 상세 정보로 한 글자씩 깊이 있게 익혀 장기 기억을 강화합니다.
+            </p>
+          </div>
+
+          <!-- Feature 4 -->
+          <div
+            id="feature-4"
+            class="bg-white rounded-2xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-200 border border-slate-200"
+          >
+            <div class="flex items-center justify-start mb-6">
+              <div
+                class="w-14 h-14 bg-purple-50 rounded-xl flex items-center justify-center relative"
+              >
+                <svg
+                  class="w-8 h-8 text-hanja-primary"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M13 10V3L4 14h7v7l9-11h-7z"
+                  ></path>
+                </svg>
+              </div>
+            </div>
+            <h3 class="text-2xl font-bold text-hanja-dark mb-3">
+              합리적 접근 제어
+            </h3>
+            <p class="text-base md:text-lg text-hanja-gray leading-relaxed">
+              체험기(로그인 불필요) → 정착기(자유 이용) → 이후 Basic은 1일 2회·광고 시청, Premium은 무제한 이용으로 지속 학습을 지원합니다.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Call to Action -->
+    <section
+      id="final-cta-section"
+      class="bg-hanja-dark py-16 px-4 md:py-24 md:px-8"
+    >
+      <div class="max-w-4xl mx-auto text-center">
+        <h2
+          id="final-cta-title"
+          class="text-3xl md:text-6xl font-bold text-white mb-6 leading-tight"
+        >
+          한자 학습, 감이 아닌<br />
+          <span class="text-purple-300">데이터로 완주하세요</span>
+        </h2>
+        <p class="text-base md:text-lg text-slate-300 mb-10">
+          도감과 타임라인으로 동기 부여를 이어가는 한자 학습 여정
+        </p>
+        <button
+          id="cta-start-final"
+          class="bg-hanja-primary text-white px-8 py-3.5 rounded-lg font-semibold text-base hover:bg-purple-700 transition-all duration-200 inline-flex items-center mb-4 shadow-lg hover:shadow-xl"
+        >
+          무료로 시작하기
+          <svg
+            class="w-5 h-5 ml-2"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M9 5l7 7-7 7"
+            ></path>
+          </svg>
+        </button>
+        <p class="text-sm text-slate-400">신용카드 정보가 필요 없습니다.</p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer
+      id="footer"
+      class="bg-hanja-dark border-t border-slate-700 py-12 px-4 md:px-8 text-center"
+    >
+      <div class="max-w-4xl mx-auto text-center">
+        <h3 class="text-2xl font-bold text-white mb-2">한자벨 Hanjabelle</h3>
+        <p class="text-slate-400 text-sm mb-6">
+          2,136자 상용한자, 아름답게 완주하기
+        </p>
+        <p class="text-xs text-slate-500">
+          © 2024 Hanjabelle. All rights reserved.
+        </p>
+      </div>
+    </footer>
+  </body>
 </html>

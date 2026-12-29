@@ -1,6 +1,6 @@
 # Surflo App Privacy Policy
 
-**Last updated: 2026-05-06**
+**Last updated: 2026-12-29**
 
 This Privacy Policy applies to the Surflo app (hereinafter referred to as the "Application"), created by the Service Provider as a commercial service.
 The Application is provided "AS IS" for use.
@@ -47,6 +47,23 @@ The Application uses third-party services which have their own Privacy Policies:
 - Google Analytics for Firebase
 - Firebase Crashlytics
 
+**Advertising**
+
+Users without a subscription may see banner ads provided by Google AdMob. Ads are not shown on the screens where you enter records, and subscribers see no ads.
+
+- We request **non-personalized ads** only, and we do not ask for permission to track you across other apps and websites.
+- Even for non-personalized ads, the AdMob SDK may collect your IP address (which can be used to estimate your general location), device or app identifiers, ad and app interactions, and crash and performance data.
+- Your ledger records are never sent to the advertising service.
+- Where the law requires it (for example, in the EEA, the UK and Switzerland), a consent message is shown before any ad is requested. You can change your choice later in Settings.
+
+**Feedback and Inquiries**
+
+When you send a message from Settings > Feedback, the Application transmits the type and text of your message, the reply email address if you provide one, the app version, operating system and version, device language and region, and, if you are signed in, your account identifier.
+
+- The message is delivered to the Service Provider by email through Resend (resend.com).
+- Firebase App Check is used to confirm that the request comes from the genuine Application.
+- This information is used only to respond to you and to fix problems.
+
 **Information Disclosure**
 
 User data may be disclosed:
@@ -84,6 +101,10 @@ The Application does not target users under 13 years old.
 
 We take measures to safeguard the confidentiality of your information, including physical, electronic, and procedural safeguards.
 
+**Backups**
+
+When you create a backup, the Application encrypts your records on your device with a password you choose and lets you save the file wherever you like, such as iCloud Drive or Google Drive. We do not receive the file or the password, and we cannot recover a backup if the password is lost.
+
 ---
 
 ## 8. Paid Services, Subscriptions, and Payment Data
@@ -107,7 +128,8 @@ Due to the nature of digital subscription services, payments processed for a sub
 
 - **Natural Language Search:** Find transactions using plain-language queries.
 - **Photo Auto-Registration:** Automatically log expenses by photographing receipts.
-- **Year-End Tax Settlement:** Auto-calculate and register year-end tax deductions (Korea/Japan).
+- **Encrypted Backup:** Save all your records as a password-protected file.
+- **No Ads:** Banner ads are removed while your subscription is active.
 
 ---
 
